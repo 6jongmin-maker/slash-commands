@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="앱, IDE 확장, 터미널에서 사용하는 Codex 슬래시 명령을 순서대로 배우는 실용 가이드">
+  <title>Codex / Guide — 슬래시 커맨드 튜토리얼</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#"><span class="brand-icon">/</span> codex <span class="brand-sub">FIELD GUIDE</span></a><a href="#sources">공식 문서 ↗</a></header>
+  <main>
+    <section class="hero">
+      <div><p class="eyebrow">작은 명령, 더 편한 작업</p><h1>Codex를 다루는<br>가장 짧은 방법<span>.</span></h1><p class="intro">슬래시 하나로 계획부터 코드 검토까지.<br>자주 쓰는 명령만, 처음 배우기 좋은 순서로 모았습니다.</p><a class="start" href="#learn">명령어 살펴보기 <span>↓</span></a></div>
+      <div class="terminal" aria-label="슬래시 명령 사용 예시"><div class="terminal-top"><span>● ● ●</span><span>CODEX · QUICK START</span></div><div class="terminal-body"><p class="muted">복잡한 작업을 시작하기 전</p><p class="terminal-command"><span>›</span> /plan</p><div class="terminal-response"><span>✳</span><p>먼저 계획을 세워볼까요?<br><span class="muted">요구사항 확인 → 구현 → 검증</span></p></div><div class="terminal-bottom"><span>PLAN MODE</span><span>준비되면 구현으로 →</span></div></div></div>
+    </section>
+    <section class="how"><span class="section-tag">HOW TO</span><p><strong>채팅 입력창에 <code>/</code> 입력</strong><span> → 명령 선택 → 실행</span></p><small>터미널에서는 먼저 <code>codex</code>를 실행하세요.</small></section>
+    <section id="learn" class="learning">
+      <div class="section-heading"><div><p class="eyebrow">YOUR COMMAND TOOLKIT</p><h2>하나씩, 내 작업에 익히기</h2></div><span id="count" role="status" aria-live="polite"></span></div>
+      <div class="toolbar"><div class="filters" role="group" aria-label="사용 환경 필터"><button class="active" data-filter="all" aria-pressed="true">전체</button><button data-filter="app" aria-pressed="false">앱</button><button data-filter="ide" aria-pressed="false">IDE 확장</button><button data-filter="cli" aria-pressed="false">터미널</button></div><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="명령어 또는 용도 검색" aria-label="명령어 또는 용도 검색"></label></div>
+      <p class="filter-note">배지는 공식 문서에 명시된 지원 환경입니다. 버전·계정·작업 상태에 따라 표시되는 명령은 달라질 수 있습니다.</p>
+      <div id="commands" class="cards"></div>
+      <div id="empty" hidden><p>일치하는 명령이 없습니다.</p><button id="reset">검색과 필터 초기화</button></div>
+    </section>
+    <section class="recipe"><div><p class="eyebrow">TRY THIS FIRST</p><h2>첫 프로젝트라면, 이 순서로.</h2><p>작은 페이지 하나를 만들며 세 가지 명령부터 익혀보세요.</p></div><ol><li><code>/init</code><span>프로젝트 규칙 준비</span></li><li><code>/plan</code><span>만들 방법 정리</span></li><li><code>/review</code><span>구현 후 변경 검토</span></li></ol><small>계획을 확인한 뒤 구현을 요청하고, 변경이 생기면 검토하세요.</small></section>
+    <footer id="sources"><div><strong>codex / guide</strong><p>공식 문서 확인 · 2026.11.18</p></div><div><a href="https://learn.chatgpt.com/docs/reference/slash-commands" target="_blank" rel="noreferrer">앱 명령 ↗</a><a href="https://learn.chatgpt.com/docs/developer-commands?surface=ide" target="_blank" rel="noreferrer">IDE 명령 ↗</a><a href="https://learn.chatgpt.com/docs/developer-commands?surface=cli" target="_blank" rel="noreferrer">터미널 명령 ↗</a><p>여기는 학습용 가이드입니다. 명령은 실제 Codex 입력창에서 실행하세요.</p></div></footer>
+  </main>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
