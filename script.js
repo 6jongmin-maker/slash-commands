@@ -1,3 +1,30 @@
+const themeToggle = document.querySelector('#theme-toggle');
+const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
+let savedTheme = null;
+try {
+  savedTheme = localStorage.getItem('codex-guide-theme');
+} catch {}
+function applyTheme(theme) {
+  const isDark = theme === 'dark';
+  document.documentElement.dataset.theme = theme;
+  themeToggle.textContent = isDark ? '라이트 모드' : '다크 모드';
+  themeToggle.setAttribute('aria-pressed', String(isDark));
+  themeToggle.setAttribute('aria-label', isDark ? '라이트 모드로 전환' : '다크 모드로 전환');
+}
+applyTheme(savedTheme === 'light' || savedTheme === 'dark' ? savedTheme : (systemTheme.matches ? 'dark' : 'light'));
+themeToggle.addEventListener('click', () => {
+  savedTheme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  applyTheme(savedTheme);
+  try {
+    localStorage.setItem('codex-guide-theme', savedTheme);
+  } catch {}
+});
+systemTheme.addEventListener('change', event => {
+  if (savedTheme !== 'light' && savedTheme !== 'dark') {
+    applyTheme(event.matches ? 'dark' : 'light');
+  }
+});
+
 const appSource = 'https://learn.chatgpt.com/docs/reference/slash-commands';
 const developerSource = 'https://learn.chatgpt.com/docs/developer-commands';
 const commands = [

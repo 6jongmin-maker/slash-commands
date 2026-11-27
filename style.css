@@ -5,6 +5,8 @@
     --ink: #20252b;
     --muted: #737b84;
     --line: #e2e5e9;
+    --surface: #fff;
+    color-scheme: light;
     --green: #147d59
 }
 
@@ -309,7 +311,7 @@ h2 {
 }
 
 .filters button.active {
-    background: white;
+    background: var(--surface);
     color: var(--ink);
     box-shadow: 0 1px 4px #17202a15;
     font-weight: 700
@@ -319,7 +321,7 @@ h2 {
     display: flex;
     align-items: center;
     gap: 10px;
-    background: white;
+    background: var(--surface);
     border: 1px solid var(--line);
     border-radius: 8px;
     padding: 0 13px;
@@ -355,7 +357,7 @@ h2 {
 .card {
     border: 1px solid var(--line);
     border-radius: 11px;
-    background: white;
+    background: var(--surface);
     padding: 23px;
     display: flex;
     flex-direction: column;
@@ -488,7 +490,7 @@ summary {
 
 #reset {
     border: 1px solid var(--line);
-    background: white;
+    background: var(--surface);
     padding: 8px 16px;
     border-radius: 6px
 }
@@ -733,5 +735,94 @@ footer p {
     *::after {
         transition: none !important;
         transform: none !important
+    }
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 12px
+}
+
+#theme-toggle {
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    background: var(--surface);
+    color: var(--ink);
+    padding: 7px 10px;
+    white-space: nowrap
+}
+
+:root[data-theme='dark'] {
+    color-scheme: dark;
+    --paper: #151a20;
+    --surface: #20272f;
+    --ink: #edf1f5;
+    --muted: #b2bdc8;
+    --line: #3b4652;
+    --green: #79d7af
+}
+
+[data-theme='dark'] .brand-icon,
+[data-theme='dark'] .start {
+    background: #dce7e1;
+    color: #17251e
+}
+
+[data-theme='dark'] .filters,
+[data-theme='dark'] .example {
+    background: #182027;
+    border-color: var(--line)
+}
+
+[data-theme='dark'] .section-tag,
+[data-theme='dark'] .category,
+[data-theme='dark'] .recipe {
+    background: #20372d;
+    border-color: #3d6050
+}
+
+[data-theme='dark'] .filters button,
+[data-theme='dark'] .example span,
+[data-theme='dark'] .badge,
+[data-theme='dark'] .copy,
+[data-theme='dark'] footer,
+[data-theme='dark'] footer strong,
+[data-theme='dark'] footer a,
+[data-theme='dark'] .brand-sub,
+[data-theme='dark'] .recipe p:not(.eyebrow),
+[data-theme='dark'] .recipe li span,
+[data-theme='dark'] .recipe small {
+    color: var(--muted)
+}
+
+[data-theme='dark'] .filters button.active {
+    color: var(--ink)
+}
+
+[data-theme='dark'] .recipe li code {
+    color: var(--green)
+}
+
+[data-theme='dark'] .badge,
+[data-theme='dark'] .detail,
+[data-theme='dark'] .recipe small {
+    border-color: var(--line)
+}
+
+@media(max-width:580px) {
+    .header-actions {
+        gap: 8px;
+        font-size: 10px
+    }
+
+    .topbar {
+        padding-inline: 16px;
+        gap: 10px
+    }
+
+    .brand-sub {
+        display: none
     }
 }
