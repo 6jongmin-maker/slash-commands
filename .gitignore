@@ -1,0 +1,8 @@
+# macOS 임시 파일
+.DS_Store
+._*
+
+# 로컬 비밀 설정 (공유용 예시 파일은 포함)
+.env
+.env.*
+!.env.example
