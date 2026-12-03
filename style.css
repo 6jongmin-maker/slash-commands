@@ -50,7 +50,8 @@ button {
 
 button:focus-visible,
 a:focus-visible,
-input:focus-visible {
+input:focus-visible,
+summary:focus-visible {
     outline: 3px solid #46aa88;
     outline-offset: 4px
 }
@@ -351,7 +352,8 @@ h2 {
 .cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 17px
+    gap: 17px;
+    align-items: start
 }
 
 .card {
@@ -359,8 +361,6 @@ h2 {
     border-radius: 11px;
     background: var(--surface);
     padding: 23px;
-    display: flex;
-    flex-direction: column;
     transition: border-color .2s, transform .2s
 }
 
@@ -825,4 +825,34 @@ footer p {
     .brand-sub {
         display: none
     }
+}
+
+.card-summary {
+  list-style: none;
+  position: relative;
+  padding-bottom: 25px;
+}
+
+.card-summary::-webkit-details-marker {
+  display: none;
+}
+
+.card-toggle {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  color: var(--green);
+  font-size: 11px;
+}
+
+.card-toggle::after {
+  content: '펼치기 ＋';
+}
+
+.card[open] > .card-summary .card-toggle::after {
+  content: '접기 −';
+}
+
+.card-content {
+  margin-top: 16px;
 }
