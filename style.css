@@ -123,8 +123,8 @@ main {
 }
 
 h1 {
-    font-size: 51px;
-    letter-spacing: -2.6px;
+    font-size: 42px;
+    letter-spacing: -2px;
     line-height: 1.3;
     margin: 0 0 23px;
     font-weight: 800
@@ -283,7 +283,7 @@ h2 {
 }
 
 #count {
-    font-size: 12px;
+    font-size: 11px;
     color: var(--muted)
 }
 
@@ -606,7 +606,7 @@ footer p {
     }
 
     h1 {
-        font-size: 44px
+        font-size: 38px
     }
 }
 
@@ -617,7 +617,7 @@ footer p {
     }
 
     h1 {
-        font-size: 35px
+        font-size: 30px
     }
 
     .cards {
@@ -659,7 +659,7 @@ footer p {
     }
 
     h1 {
-        font-size: 39px
+        font-size: 32px
     }
 
     .terminal {
@@ -721,7 +721,7 @@ footer p {
 
     #count {
         white-space: nowrap;
-        font-size: 10px
+        font-size: 9px
     }
 }
 
