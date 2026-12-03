@@ -39,7 +39,17 @@ const commands = [
   {name:'/fork',title:'다른 방향으로 시도하기',description:'현재 대화를 바탕으로 새 대화를 만들어 다른 접근을 시도합니다.',category:'04 · 이어가기',platforms:['app','ide','cli'],example:'/fork',tip:'앱은 로컬 대화 또는 worktree, IDE는 로컬 대화 복사를 지원합니다. CLI는 현재 대화를 분기합니다.'},
   {name:'/resume',title:'이전 작업 다시 열기',description:'터미널에서 저장된 이전 세션을 선택해 계속합니다.',category:'04 · 이어가기',platforms:['cli'],example:'/resume',tip:'이전 작업의 대화 흐름을 이어갈 때 사용하세요. 앱과 IDE에서는 대화 목록에서 이전 대화를 여세요.'},
   {name:'/mcp',title:'연결된 도구 확인하기',description:'연결된 MCP 서버의 상태를 살펴봅니다.',category:'05 · 확장하기',platforms:['app','ide','cli'],example:'/mcp',tip:'외부 도구가 보이지 않거나 연결 상태가 궁금할 때 확인하세요. 서버 연결 설정과는 별개입니다.'},
-  {name:'/skills',title:'전문 작업 방식 불러오기',description:'터미널에서 사용할 스킬을 찾아 적용합니다.',category:'05 · 확장하기',platforms:['cli'],example:'/skills',tip:'앱에서는 입력창에 $를 입력해 스킬을 명시적으로 선택할 수도 있습니다. 이 카드는 /skills 명령의 CLI 지원을 표시합니다.'}
+  {name:'/skills',title:'전문 작업 방식 불러오기',description:'터미널에서 사용할 스킬을 찾아 적용합니다.',category:'05 · 확장하기',platforms:['cli'],example:'/skills',tip:'앱에서는 입력창에 $를 입력해 스킬을 명시적으로 선택할 수도 있습니다. 이 카드는 /skills 명령의 CLI 지원을 표시합니다.'},
+  {name:'/permissions',title:'작업 권한 정하기',description:'승인 없이 허용할 작업 범위를 설정합니다.',category:'06 · 터미널 활용',platforms:['cli'],example:'/permissions',tip:'권한을 바꾸기 전 허용 범위를 확인하세요.'},
+  {name:'/config',title:'터미널 환경 설정하기',description:'터미널의 표시와 알림 설정을 찾고 변경합니다.',category:'06 · 터미널 활용',platforms:['cli'],example:'/config',tip:'사용하기 편한 화면과 알림을 설정하세요.'},
+  {name:'/keymap',title:'단축키 바꾸기',description:'터미널 단축키를 확인하고 변경합니다.',category:'06 · 터미널 활용',platforms:['cli'],example:'/keymap',tip:'변경한 단축키는 설정 파일에 저장됩니다.'},
+  {name:'/new',title:'새 대화 시작하기',description:'CLI를 종료하지 않고 새 대화를 시작합니다.',category:'06 · 터미널 활용',platforms:['cli'],example:'/new',tip:'다른 작업을 시작할 때 사용하세요.'},
+  {name:'/rename',title:'대화 이름 정하기',description:'현재 대화의 이름을 변경합니다.',category:'06 · 터미널 활용',platforms:['cli'],example:'/rename',tip:'나중에 찾기 쉬운 이름을 붙이세요.'},
+  {name:'/copy',title:'응답 복사하기',description:'응답이나 코드 블록을 골라 복사합니다.',category:'06 · 터미널 활용',platforms:['cli'],example:'/copy',tip:'필요한 부분을 선택해 가져가세요.'},
+  {name:'/mention',title:'파일 첨부하기',description:'파일을 대화에 연결합니다.',category:'06 · 터미널 활용',platforms:['cli'],example:'/mention',tip:'명령 뒤에 파일 경로를 입력하세요.'},
+  {name:'/ps',title:'실행 중인 작업 확인하기',description:'백그라운드 터미널과 최근 출력을 확인합니다.',category:'06 · 터미널 활용',platforms:['cli'],example:'/ps',tip:'오래 걸리는 작업의 진행을 살펴보세요.'},
+  {name:'/stop',title:'백그라운드 작업 멈추기',description:'현재 세션의 백그라운드 터미널을 모두 중지합니다.',category:'06 · 터미널 활용',platforms:['cli'],example:'/stop',tip:'계속 실행할 작업이 없는지 먼저 확인하세요.'},
+  {name:'/quit',title:'터미널 세션 끝내기',description:'Codex CLI를 종료합니다.',category:'06 · 터미널 활용',platforms:['cli'],example:'/quit',tip:'작업을 마쳤을 때 사용하세요.'}
 ];
 const labels = {app:'앱',ide:'IDE 확장',cli:'터미널'};
 let activeFilter = 'all';
