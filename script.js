@@ -63,9 +63,6 @@ function render(){
     const source = activeFilter === 'cli' || !command.platforms.includes('app') ? `${developerSource}?surface=${activeFilter === 'ide' ? 'ide' : 'cli'}` : appSource;
     return `<details class="card"><summary class="card-summary"><div class="card-top"><span class="step">LESSON ${String(index+1).padStart(2,'0')}</span><span class="category">${command.category}</span></div><h3>${command.name}</h3><h4>${command.title}</h4><span class="card-toggle" aria-hidden="true"></span></summary><div class="card-content"><p class="description">${command.description}</p><div class="example"><span>CODEX 입력창</span><code>${command.example}</code></div><div class="card-bottom"><div class="badges">${command.platforms.map(platform=>`<span class="badge">${labels[platform]}</span>`).join('')}</div><button class="copy" data-command="${command.name}" aria-label="${command.name} 복사">복사 ↗</button></div><details class="detail"><summary>언제 사용하나요?</summary><p>${command.tip}</p><p><a href="${source}" target="_blank" rel="noreferrer">공식 문서에서 확인 ↗</a></p></details></div></details>`;
   }).join('');
-  const count = document.querySelector('#count');
-  count.textContent = String(visible.length);
-  count.setAttribute('aria-label', `전체 ${commands.length}개 중 ${visible.length}개 명령`);
   document.querySelector('#empty').hidden = visible.length > 0;
 }
 document.querySelectorAll('[data-filter]').forEach(button => button.addEventListener('click',()=>{
